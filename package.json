@@ -1,0 +1,16 @@
+{
+  "name": "telegram-llama-bridge",
+  "version": "1.0.0",
+  "description": "Thin bridge between Telegram Bot API and llama-server",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "telegram",
+    "llama",
+    "bridge"
+  ],
+  "license": "MIT"
+}

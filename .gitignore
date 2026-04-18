@@ -1,0 +1,5 @@
+.env
+sessions.jsonl
+logs/
+node_modules/
+*.log
